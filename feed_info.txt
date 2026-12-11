@@ -1,2 +1,2 @@
 "feed_publisher_name","feed_publisher_url","feed_lang","feed_start_date","feed_end_date","feed_version"
-"九州産交バス","https://www.sankobus.jp/","ja","20261204","20270313","20261204_20261210"
+"九州産交バス","https://www.sankobus.jp/","ja","20261204","20270314","20261204_20261211"
